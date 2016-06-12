@@ -40,3 +40,37 @@ With body fields as `x-www-form-urlencoded`:
 With body fields as `x-www-form-urlencoded`:
 - `id` (From Google)
 - `timestamp` Current time in milliseconds
+
+#### (POST) Update Description
+```
+/updateDescription/
+```
+With body fields as `x-www-form-urlencoded`:
+- `id` (From Google)
+- `description`
+
+#### (POST) Update Rate
+```
+/updateRate/
+```
+With body fields as `x-www-form-urlencoded`:
+- `id` (From Google)
+- `rate`
+
+#### (POST) Update Skype ID
+```
+/updateSkypeID/
+```
+With body fields as `x-www-form-urlencoded`:
+- `id` (From Google)
+- `skypeID`
+
+#### (POST) Add Skill
+```
+/addSkill/
+```
+With body fields as `x-www-form-urlencoded`:
+- `id` (From Google)
+- `skill` 
+
+#### (POST) 
