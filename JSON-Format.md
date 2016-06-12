@@ -7,6 +7,7 @@ google: {
   email: String,
   name: String
 },
+description: String,
 money: Number,
 skills: [skillSchema],
 reviews: [reviewSchema],
