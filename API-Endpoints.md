@@ -26,8 +26,16 @@ With body fields as `x-www-form-urlencoded`:
 
 #### (POST) Add Review for User
 ```
-/addReview`
+/addReview/
 ```
 With body fields as `x-www-form-urlencoded`:
 - `id` (From Google)
 - `review` Stars to rate
+
+#### (POST) Update User Last Logged In Time
+```
+/updateLogin/
+```
+With body fields as `x-www-form-urlencoded`:
+- `id` (From Google)
+- `timestamp` Current time in milliseconds
