@@ -11,7 +11,8 @@ money: Number,
 skills: [skillSchema],
 reviews: [reviewSchema],
 rate: Number,
-skypeID: String
+skypeID: String,
+lastLoggedIn: Number
 ```
 
 #### JSON Format: Skill (skillSchema)
