@@ -20,6 +20,7 @@ With body fields as `x-www-form-urlencoded`:
 - `id` (From Google)
 - `email` (From Google)
 - `name` (From Google)
+- `description`
 - `skills`
 - `rate` 
 - `skypeID`
