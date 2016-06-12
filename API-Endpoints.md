@@ -72,5 +72,3 @@ With body fields as `x-www-form-urlencoded`:
 With body fields as `x-www-form-urlencoded`:
 - `id` (From Google)
 - `skill` 
-
-#### (POST) 
